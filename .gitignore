@@ -1,0 +1,39 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+dist/
+build/
+.npm/
+
+# React Native / Expo
+.expo/
+.expo-shared/
+web-build/
+
+# Java / Maven / Spring Boot
+target/
+*.class
+*.jar
+*.war
+*.log
+
+# IDE settings
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+
+# Additional local configuration
+*.local
+*.orig
