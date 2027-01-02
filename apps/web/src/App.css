@@ -1,0 +1,48 @@
+/* Navigation bar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 6%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Logo */
+.navbar-logo {
+  font-size: 25px;
+  font-weight: 700;
+  color: #176b5b;
+}
+
+/* Navigation links */
+.navbar-links {
+  display: flex;
+  gap: 32px;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: #243746;
+  font-size: 15px;
+}
+
+/* Navigation actions */
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.login-link {
+  text-decoration: none;
+  color: #176b5b;
+}
+
+.signup-button {
+  text-decoration: none;
+  background-color: #176b5b;
+  color: white;
+  padding: 11px 20px;
+  border-radius: 8px;
+}
